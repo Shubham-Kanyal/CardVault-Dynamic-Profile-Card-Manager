@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardVault| Create. Manage. Share</title>
+    <link rel="icon" href="https://github.com/Shubham-Kanyal/CardVault-Dynamic-Profile-Card-Manager/blob/Assets/Assets/Logo(Short).png?raw=true" type="image/x-icon">
+    <link rel="stylesheet" href="card_vault.css">
+    <!-- LINK TO FONTS.GOOGLE.COM/ICONS -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <!-- <script src="script.js" defer></script> -->
+</head>
+<body>
+    <div class="side-bar">
+        <div class="side-bar-title">
+            <!-- <h1>CardVault</h1> -->
+            <!-- <h2>People. Ideas. Connections</h2> -->
+             <img src="https://github.com/Shubham-Kanyal/CardVault-Dynamic-Profile-Card-Manager/blob/Assets/Assets/Logo(Full)-Transparent(Light).png?raw=true" alt="" id="side-bar-logo">
+        </div>
+        <div class="side-bar-tabs">
+            <button id="sidebar-home-btn">
+                <h1>
+                    <span class="material-symbols-outlined">home</span>
+                    Home
+                </h1>
+            </button>
+            <button id="sidebar-favs-btn">
+                <h1>
+                    <span class="material-symbols-outlined">favorite</span>
+                    Favorites
+                </h1>
+            </button>
+            <button id="sidebar-aboutme-btn">
+                <h1>
+                    <span class="material-symbols-outlined">person</span>
+                    About Me
+                </h1>
+            </button>
+            <button id="sidebar-projects-btn">
+                <h1>
+                    <span class="material-symbols-outlined">folder</span>
+                    Projects
+                </h1>
+            </button>
+            <button id="sidebar-connect-btn">
+                <h1>
+                    <span class="material-symbols-outlined">handshake</span>
+                    Connect
+                </h1>
+            </button>
+        </div>
+        <div class="side-bar-motto">
+            <h1>"Organize <span>People, Ideas</span> <span>and Opportunities"</span></h1>
+            <img src="https://github.com/Shubham-Kanyal/CardVault-Dynamic-Profile-Card-Manager/blob/Assets/Assets/Blue%20wave(Transparent).png?raw=true" alt="">
+        </div>
+    </div>
+    
+    <div class="main">
+         <div class="navbar">
+            <div class="profile">
+                <img src="https://images.unsplash.com/vector-1742875355318-00d715aec3e8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHBsYWNlaG9sZGVyJTIwcGVyc29ufGVufDB8fDB8fHww" alt="">
+                <h1>Shubham</h1>
+                <button>
+                    <span class="material-symbols-outlined">keyboard_arrow_down</span>
+                </button>
+                <button id="navbar-menu-btn">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="hero">
+            <div class="hero-title">
+                <div class="title">
+                    <h1>Favorites & <span>Pinned</span></h1>
+                    <h2>Your important cards, all in one place.</h2>
+                </div>
+            </div>
+            <!-- <div class="hero-features">
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">
+                        <span class="material-symbols-outlined" id="create-card-img">bolt</span>
+                    </div>
+                    <div class="hero-feature-text">
+                        <h1 id="hero-feature-title">Create Cards</h1>
+                        <h2 id="hero-feature-subtitle">Add people or ideas</h2>
+                    </div>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">
+                        <span class="material-symbols-outlined" id="customize-card-img">palette</span>
+                    </div>
+                    <div class="hero-feature-text">
+                        <h1 id="hero-feature-title">Customize</h1>
+                        <h2 id="hero-feature-subtitle">Make it yours</h2>
+                    </div>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">
+                        <span class="material-symbols-outlined" id="favorite-card-img">favorite</span>
+                    </div>
+                    <div class="hero-feature-text">
+                        <h1 id="hero-feature-title">Favorite & Pin</h1>
+                        <h2 id="hero-feature-subtitle">Keep important ones close</h2>
+                    </div>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">
+                        <span class="material-symbols-outlined" id="share-card-img">share</span>
+                    </div>
+                    <div class="hero-feature-text">
+                        <h1 id="hero-feature-title">Share & Copy</h1>
+                        <h2 id="hero-feature-subtitle">Easily share or duplicate</h2>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+
+        <div class="pinned-card-manager">
+            <!-- <div class="card-manager-widgets">
+                <input type="search" placeholder="🔍︎ Search cards by theme, role ,or keyword..." id="card-manager-searchbar">
+                <button id="allcards-btn">All</button>
+                <button id="favcards-btn">
+                    <span class="material-symbols-outlined">favorite</span>
+                Favorites</button>
+                <button id="pinards-btn">
+                    <span class="material-symbols-outlined">keep</span>
+                Pinned</button>
+                <button id="sortcards-btn">Sort
+                    <span class="material-symbols-outlined">keyboard_arrow_down</span>
+                </button>
+                <button id="addnewcards-btn">
+                    <span class="material-symbols-outlined">add</span>
+                    Add New Card
+                </button>
+            </div> -->
+            <div class="pinned-cards-banner">
+                <div class="pinned-cards-banner-header">
+                    <div class="pinned-cards-section-logo">
+                        <span class="material-symbols-outlined" id="pinned-cards-pinned-logo">keep</span>
+                    </div>
+                    <div class="pinned-cards-section-text">
+                        <h1 id="pinned-cards-heading">
+                            Pinned Cards
+                        </h1>
+                        <h2 id="pinned-cards-subheading">
+                            Cards you've pinned for quick access.
+                        </h2>
+                    </div>
+                </div>
+                <div class="pinned-cards-banner-widgets">
+                    <h1 id="pinned-cards-count"><span>4</span> Pinned</h1>
+                    <h2 id="pinned-viewall">View All
+                        <span class="material-symbols-outlined" id="pinned-cards-viewall-init-logo">keyboard_arrow_right</span>
+                        <span class="material-symbols-outlined" id="pinned-cards-viewall-hover-logo">arrow_right</span>
+                    </h2>
+                </div>
+            </div>
+            <div class="pinned-cards-section">
+                <!-- <div class="card">
+                    <div class="card-dets">
+                        <img src="https://plus.unsplash.com/premium_photo-1675200124904-dfadce24119f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d29tYW58ZW58MHx8MHx8fDA%3D" alt="" class="card-pfp">
+                        <h1 class="card-person">Scarlett Smith</h1>
+                        <h1 class="card-role">Backend Engineer</h1>
+                        <h1 class="card-bio">Enjoys complex problems and optimizing APIs.</h1>
+                    </div>
+                    <div class="card-skills">
+                        <h1 class="card-skill">Node js</h1>
+                        <h1 class="card-skill">MongoDB</h1>
+                        <h1 class="card-skill">System Design</h1>
+                    </div>
+                    <div class="card-widgets">
+                        <button class="edit-card-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                        </button>
+                        <button class="copy-card-btn">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </button>
+                        <button class="share-card-btn">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button class="fav-card-btn">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <button class="pin-card-btn">
+                            <span class="material-symbols-outlined">keep</span>
+                        </button>
+                        <button class="del-card-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-dets">
+                        <img src="https://plus.unsplash.com/premium_photo-1690587673708-d6ba8a1579a5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixclass=M3wxMjA3fDB8MHxzZWFyY2h8OXx8d29tYW58ZW58MHx8MHx8fDA%3D" alt="" class="card-pfp">
+                        <h1 class="card-person">Maria Fox</h1>
+                        <h1 class="card-role">UI/UX Designer</h1>
+                        <h1 class="card-bio">Passionate about user experience and clear design.</h1>
+                    </div>
+                    <div class="card-skills">
+                        <h1 class="card-skill">Figma</h1>
+                        <h1 class="card-skill">UI/UX</h1>
+                        <h1 class="card-skill">Product Design</h1>
+                    </div>
+                    <div class="card-widgets">
+                        <button class="edit-card-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                        </button>
+                        <button class="copy-card-btn">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </button>
+                        <button class="share-card-btn">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button class="fav-card-btn">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <button class="pin-card-btn">
+                            <span class="material-symbols-outlined">keep</span>
+                        </button>
+                        <button class="del-card-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-dets">
+                        <img src="https://images.pexels.com/photos/24287724/pexels-photo-24287724.jpeg" alt="" class="card-pfp">
+                        <h1 class="card-person">James Lee</h1>
+                        <h1 class="card-role">DevOps Engineer</h1>
+                        <h1 class="card-bio">Loves automating workflows and cloud infrastructure.</h1>
+                    </div>
+                    <div class="card-skills">
+                        <h1 class="card-skill">AWS</h1>
+                        <h1 class="card-skill">Docker</h1>
+                        <h1 class="card-skill">CI/CD</h1>
+                    </div>
+                    <div class="card-widgets">
+                        <button class="edit-card-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                        </button>
+                        <button class="copy-card-btn">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </button>
+                        <button class="share-card-btn">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button class="fav-card-btn">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <button class="pin-card-btn">
+                            <span class="material-symbols-outlined">keep</span>
+                        </button>
+                        <button class="del-card-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-dets">
+                        <img src="https://plus.unsplash.com/premium_photo-1668896122554-2a4456667f65?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixclass=M3wxMjA3fDB8MHxzZWFyY2h8MjF8fHdvbWFufGVufDB8fDB8fHww" alt="" class="card-pfp">
+                        <h1 class="card-person">Priya Sharma</h1>
+                        <h1 class="card-role">Product Manager</h1>
+                        <h1 class="card-bio">Turning ideas into real-world products.</h1>
+                    </div>
+                    <div class="card-skills">
+                        <h1 class="card-skill">Strategy</h1>
+                        <h1 class="card-skill">agile</h1>
+                        <h1 class="card-skill">Product</h1>
+                    </div>
+                    <div class="card-widgets">
+                        <button class="edit-card-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                        </button>
+                        <button class="copy-card-btn">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </button>
+                        <button class="share-card-btn">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button class="fav-card-btn">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <button class="pin-card-btn">
+                            <span class="material-symbols-outlined">keep</span>
+                        </button>
+                        <button class="del-card-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                        </button>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+
+        <div class="fav-card-manager">
+            <!-- <div class="card-manager-widgets">
+                <input type="search" placeholder="🔍︎ Search cards by theme, role ,or keyword..." id="card-manager-searchbar">
+                <button id="allcards-btn">All</button>
+                <button id="favcards-btn">
+                    <span class="material-symbols-outlined">favorite</span>
+                Favorites</button>
+                <button id="pinards-btn">
+                    <span class="material-symbols-outlined">keep</span>
+                Pinned</button>
+                <button id="sortcards-btn">Sort
+                    <span class="material-symbols-outlined">keyboard_arrow_down</span>
+                </button>
+                <button id="addnewcards-btn">
+                    <span class="material-symbols-outlined">add</span>
+                    Add New Card
+                </button>
+            </div> -->
+            <div class="fav-cards-banner">
+                <div class="fav-cards-banner-header">
+                    <div class="fav-cards-section-logo">
+                        <span class="material-symbols-outlined" id="fav-cards-fav-logo">favorite</span>
+                    </div>
+                    <div class="fav-cards-section-text">
+                        <h1 id="fav-cards-heading">
+                            Favorite Cards
+                        </h1>
+                        <h2 id="fav-cards-subheading">
+                            Cards you've marked as favorites.
+                        </h2>
+                    </div>
+                </div>
+                <div class="fav-cards-banner-widgets">
+                    <h1 id="fav-cards-count"><span>4</span> Favorites</h1>
+                    <h2 id="fav-viewall">View All
+                        <span class="material-symbols-outlined" id="fav-cards-viewall-init-logo">keyboard_arrow_right</span>
+                        <span class="material-symbols-outlined" id="fav-cards-viewall-hover-logo">arrow_right</span>
+                    </h2>
+                </div>
+            </div>
+            <div class="fav-cards-section">
+                <!-- <div class="card">
+                    <div class="card-dets">
+                        <img src="https://plus.unsplash.com/premium_photo-1675200124904-dfadce24119f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d29tYW58ZW58MHx8MHx8fDA%3D" alt="" class="card-pfp">
+                        <h1 class="card-person">Scarlett Smith</h1>
+                        <h1 class="card-role">Backend Engineer</h1>
+                        <h1 class="card-bio">Enjoys complex problems and optimizing APIs.</h1>
+                    </div>
+                    <div class="card-skills">
+                        <h1 class="card-skill">Node js</h1>
+                        <h1 class="card-skill">MongoDB</h1>
+                        <h1 class="card-skill">System Design</h1>
+                    </div>
+                    <div class="card-widgets">
+                        <button class="edit-card-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                        </button>
+                        <button class="copy-card-btn">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </button>
+                        <button class="share-card-btn">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button class="fav-card-btn">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <button class="pin-card-btn">
+                            <span class="material-symbols-outlined">keep</span>
+                        </button>
+                        <button class="del-card-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-dets">
+                        <img src="https://plus.unsplash.com/premium_photo-1690587673708-d6ba8a1579a5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixclass=M3wxMjA3fDB8MHxzZWFyY2h8OXx8d29tYW58ZW58MHx8MHx8fDA%3D" alt="" class="card-pfp">
+                        <h1 class="card-person">Maria Fox</h1>
+                        <h1 class="card-role">UI/UX Designer</h1>
+                        <h1 class="card-bio">Passionate about user experience and clear design.</h1>
+                    </div>
+                    <div class="card-skills">
+                        <h1 class="card-skill">Figma</h1>
+                        <h1 class="card-skill">UI/UX</h1>
+                        <h1 class="card-skill">Product Design</h1>
+                    </div>
+                    <div class="card-widgets">
+                        <button class="edit-card-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                        </button>
+                        <button class="copy-card-btn">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </button>
+                        <button class="share-card-btn">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button class="fav-card-btn">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <button class="pin-card-btn">
+                            <span class="material-symbols-outlined">keep</span>
+                        </button>
+                        <button class="del-card-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-dets">
+                        <img src="https://images.pexels.com/photos/24287724/pexels-photo-24287724.jpeg" alt="" class="card-pfp">
+                        <h1 class="card-person">James Lee</h1>
+                        <h1 class="card-role">DevOps Engineer</h1>
+                        <h1 class="card-bio">Loves automating workflows and cloud infrastructure.</h1>
+                    </div>
+                    <div class="card-skills">
+                        <h1 class="card-skill">AWS</h1>
+                        <h1 class="card-skill">Docker</h1>
+                        <h1 class="card-skill">CI/CD</h1>
+                    </div>
+                    <div class="card-widgets">
+                        <button class="edit-card-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                        </button>
+                        <button class="copy-card-btn">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </button>
+                        <button class="share-card-btn">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button class="fav-card-btn">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <button class="pin-card-btn">
+                            <span class="material-symbols-outlined">keep</span>
+                        </button>
+                        <button class="del-card-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-dets">
+                        <img src="https://plus.unsplash.com/premium_photo-1668896122554-2a4456667f65?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixclass=M3wxMjA3fDB8MHxzZWFyY2h8MjF8fHdvbWFufGVufDB8fDB8fHww" alt="" class="card-pfp">
+                        <h1 class="card-person">Priya Sharma</h1>
+                        <h1 class="card-role">Product Manager</h1>
+                        <h1 class="card-bio">Turning ideas into real-world products.</h1>
+                    </div>
+                    <div class="card-skills">
+                        <h1 class="card-skill">Strategy</h1>
+                        <h1 class="card-skill">agile</h1>
+                        <h1 class="card-skill">Product</h1>
+                    </div>
+                    <div class="card-widgets">
+                        <button class="edit-card-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                        </button>
+                        <button class="copy-card-btn">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </button>
+                        <button class="share-card-btn">
+                            <span class="material-symbols-outlined">share</span>
+                        </button>
+                        <button class="fav-card-btn">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                        <button class="pin-card-btn">
+                            <span class="material-symbols-outlined">keep</span>
+                        </button>
+                        <button class="del-card-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                        </button>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+        
+        <br>
+<!--         <div class="create-card-toaster-msg">
+            <h1>Card Created!</h1>
+        </div>
+        <div class="copy-card-toaster-msg">
+            <h1>Card Copied!</h1>
+        </div>
+        <div class="del-card-toaster-msg">
+            <h1>Card Deleted!</h1>
+        </div> -->
+
+
+        
+        <div class="footer">
+            <div class="up">
+                <div class="col">
+                    <h1 class="footer-heading">Keep your people <span>close.</span></h1>
+                    <h2 class="footer-subheading">Cards for the people, ideas and opportunities that matter.</h2>
+                    <h2 class="footer-cardinfo">12 cards • stored on this device</h2>
+                    <div class="footer-techstack">
+                        <h1>HTML</h1>
+                        <h1>CSS</h1>
+                        <h1>Vanilla JS</h1>
+                        <h1>localStorage</h1>
+                        <h1>No Server</h1>
+                        <h1>No Tracking</h1>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <h3>EXPLORE</h3>
+                    <a href="card_vault.html">Home</a>
+                    <a href="favs-and-pinned.html">Favorites</a>
+                    <a href="about-me.html">About Me</a>
+                    <a href="projects.html">Projects</a>
+                </div>
+                <div class="col">
+                    <h3>CONNECT</h3>
+                    <a href="https://www.linkedin.com/in/shubhamkanyal/">LinkedIn</a>
+                    <a href="https://github.com/iiiamsk">GitHub</a>
+                    <a href="#">YouTube</a>
+                    <a href="mailto:shbhmkanyal@gmail.com">E-mail</a>
+                </div>
+               
+
+                <div class="footer-title">
+                    <h1>CARDVAULT</h1>
+                </div>
+                
+                
+            </div>
+            <div class="down">
+                <h1></h1>
+            </div>
+        </div>
+    </div>
+
+     <div class="hidden-sidebar">
+        <div class="left">
+            <div class="hidden-side-bar-title">
+                <!-- <h1>CardVault</h1> -->
+                <!-- <h2>People. Ideas. Connections</h2> -->
+                <img src="https://github.com/Shubham-Kanyal/CardVault-Dynamic-Profile-Card-Manager/blob/Assets/Assets/Logo(Full)-Transparent(Light).png?raw=true" alt="" id="hidden-side-bar-logo">
+                <button id="close-hidden-side-bar-btn">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <div class="hidden-side-bar-tabs">
+                <button id="hidden-sidebar-home-btn">
+                    <h1>
+                        <span class="material-symbols-outlined">home</span>
+                        Home
+                    </h1>
+                </button>
+                <button id="hidden-sidebar-favs-btn">
+                    <h1>
+                        <span class="material-symbols-outlined">favorite</span>
+                        Favorites
+                    </h1>
+                </button>
+                <button id="hidden-sidebar-aboutme-btn">
+                    <h1>
+                        <span class="material-symbols-outlined">person</span>
+                        About Me
+                    </h1>
+                </button>
+                <button id="hidden-sidebar-projects-btn">
+                    <h1>
+                        <span class="material-symbols-outlined">folder</span>
+                        Projects
+                    </h1>
+                </button>
+                <button id="hidden-sidebar-connect-btn">
+                    <h1>
+                        <span class="material-symbols-outlined">handshake</span>
+                        Connect
+                    </h1>
+                </button>
+            </div>
+            <!-- <div class="hidden-side-bar-motto">
+                <h1>"Organize <span>People, Ideas</span> <span>and Opportunities"</span></h1>
+                <img src="https://github.com/Shubham-Kanyal/CardVault-Dynamic-Profile-Card-Manager/blob/Assets/Assets/Blue%20wave(Transparent).png?raw=true" alt="">
+            </div> -->
+        </div>
+        <!-- <div class="right">
+            <button>X</button>
+        </div> -->
+    </div>
+    
+
+    <script src="card_vault.js"></script>
+</body>
+</html>
